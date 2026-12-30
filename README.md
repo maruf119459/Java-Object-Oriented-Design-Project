@@ -29,7 +29,16 @@ The diagrams are in the `Diagram` folder. Open them with [draw.io](https://app.d
 
 ## Getting started
 
-You need Java 17 and a MySQL database named `khadok_online_food_ordering`. Set your own database login and Stripe test key in `src/main/resources/application.properties`, then run:
+You need Java 17 and a MySQL database named `khadok_online_food_ordering`. Set these environment variables:
+
+| Variable | Value |
+|---|---|
+| `DB_PASSWORD` | Your MySQL password |
+| `DB_USERNAME` | Your MySQL user; the default is `root` |
+| `STRIPE_API_KEY` | Your Stripe test key |
+| `JWT_SECRET` | A random string of at least 32 characters |
+
+Then run:
 
 ```bash
 cd Khadok-Online-Food-Ordering
